@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Akvelon Task/Akvelon Task.csproj" />
+  <Project Path="Akvelon Task.Tests/Akvelon Task.Tests.csproj" />
+</Solution>
